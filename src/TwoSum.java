@@ -1,7 +1,7 @@
 import java.util.HashMap;
 import java.util.Map;
 
-public class TwoSun {
+public class TwoSum {
 
     public int[] twoSum(int[]nums, int target){
       Map<Integer, Integer> check = new HashMap<>();
@@ -20,7 +20,7 @@ public class TwoSun {
     }
 
     public static void main(String[] args) {
-      TwoSun ts = new TwoSun();
+      TwoSum ts = new TwoSum();
       int[] nums = {2, 7, 11, 15};
       int target = 13;
       int[] result = ts.twoSum(nums, target);

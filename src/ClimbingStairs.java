@@ -1,3 +1,10 @@
+// O climbing stairs é desafio clássico de dynamic programming.
+// Nele precisamos calcular quantas maneiras diferentes temos de subir uma escada com um determinado número de degraus.
+// Por exemplo, uma escada de 1 degrau temos apenas umamaneira de subir, porém uma escada de 2 degraus temos duas maneiras: subindo um degrau de cada vez ou subir os dois de uma vez.
+// E esse número de formas vai aumentando de forma não linear e medida que cresce o número de degraus a serem percorridos.
+// Isto posto, nosso desafio aqui é criar um algoritmo que consiga calcular o número máximo de formas que conseguimos subir cada escada, dadod seu número de degraus.
+// E a maneira mais fácil que fazer isso é usando a fórmula de Fibinacci. 
+
 public class ClimbingStairs {
 
   public int climbStairs(int n ){

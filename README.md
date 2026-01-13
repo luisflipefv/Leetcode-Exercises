@@ -1,18 +1,9 @@
-## Getting Started
+## Treinando Leetcode
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Esse repositório foi criado com o objetivo de agrupar os desafios de Lettcode mais comuns em entrevistas para desenvolvedor/engenheiro de software.
 
-## Folder Structure
+## Estrutura de arquivos
 
-The workspace contains two folders by default, where:
+A proncipal pasta do repositório é o `src`, onde estão os códigos dos desafios resolvidos.
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
-
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+Para os próximos passos pretendo adicionar a explicação de cada um dos desafios, incluindo complexidade espacial e temporal, notação BigO, etc.
